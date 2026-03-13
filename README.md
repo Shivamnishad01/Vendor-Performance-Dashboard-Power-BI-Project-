@@ -59,7 +59,7 @@ Vendor Filter (Interactive Slicer)
 
 📷 Dashboard Preview
 
-(Add screenshot of your dashboard here)
+
 
 🚀 Key Insights
 
